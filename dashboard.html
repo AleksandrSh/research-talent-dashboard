@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Research Talent Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Public research signal review</p>
+        <h1 id="title">Research Talent Dashboard</h1>
+      </div>
+      <div class="mode-tabs" role="tablist" aria-label="Dashboard mode">
+        <button id="candidateMode" type="button" class="mode-tab" role="tab" aria-controls="candidateView">Candidate Lookup</button>
+        <button id="areaMode" type="button" class="mode-tab" role="tab" aria-controls="areaView">Area Search</button>
+      </div>
+      <form id="searchForm" class="search" data-view="candidate">
+        <label class="sr-only" for="nameInput">Candidate name</label>
+        <input id="nameInput" type="text" autocomplete="off">
+        <button type="submit">Search</button>
+      </form>
+    </header>
+
+    <main class="layout">
+      <section id="areaView" class="panel reverse-search" aria-labelledby="reverseTitle">
+        <div class="panel-header">
+          <div>
+            <h2 id="reverseTitle">Find Researchers by Area</h2>
+            <p class="panel-subtitle">Search public research works, then aggregate recurring authors. Location is inferred from affiliated institutions.</p>
+          </div>
+          <span id="reverseStatus" class="pill">Idle</span>
+        </div>
+        <form id="reverseForm" class="reverse-form">
+          <label for="areaInput">
+            Research area
+            <input id="areaInput" type="text" placeholder="e.g. mechanistic interpretability" autocomplete="off">
+          </label>
+          <label for="locationInput">
+            Location or institution filter
+            <input id="locationInput" type="text" placeholder="e.g. Israel, IL, Tel Aviv, Stanford" autocomplete="off">
+          </label>
+          <button type="submit">Find researchers</button>
+        </form>
+        <div id="reverseResults" class="researcher-list"></div>
+      </section>
+
+      <section id="candidateView" class="candidate-view">
+        <section class="summary" aria-labelledby="summaryTitle">
+          <div>
+            <h2 id="summaryTitle">Summary</h2>
+            <p id="summaryText">Loading public research signals...</p>
+          </div>
+          <div class="score" aria-label="Signal strength">
+            <span id="scoreValue">--</span>
+            <span>signal score</span>
+          </div>
+        </section>
+
+        <section class="grid">
+          <article class="panel">
+            <div class="panel-header">
+              <h2>Likely Author Matches</h2>
+              <span id="authorStatus" class="pill">Loading</span>
+            </div>
+            <div id="authors" class="list"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <h2>Representative Papers</h2>
+              <span id="paperStatus" class="pill">Loading</span>
+            </div>
+            <div id="papers" class="list"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <h2>Expertise Areas</h2>
+              <span id="expertiseStatus" class="pill">Loading</span>
+            </div>
+            <div id="expertise" class="expertise-list"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <h2>Research Graph Links</h2>
+              <span class="pill">Manual review</span>
+            </div>
+            <div id="links" class="link-grid"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <h2>Recruiter Notes</h2>
+              <span class="pill">Generated</span>
+            </div>
+            <ul id="notes" class="notes"></ul>
+          </article>
+        </section>
+      </section>
+    </main>
+
+    <footer class="credit">
+      Built by <a href="https://www.linkedin.com/in/aleksandr-shabanov/" target="_blank" rel="noreferrer">Alex Shabanov</a>
+    </footer>
+
+    <script src="dashboard.js"></script>
+  </body>
+</html>

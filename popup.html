@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Research Talent Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="popup">
+    <main>
+      <h1>Research Talent Dashboard</h1>
+      <p class="hint">Open the dashboard, or highlight/enter a candidate name to jump straight to Candidate Lookup.</p>
+      <label for="candidateName">Candidate name</label>
+      <input id="candidateName" type="text" placeholder="Optional, e.g. Jane Doe" autocomplete="off">
+      <button id="useSelection" type="button">Use highlighted text</button>
+      <button id="openDashboard" type="button" class="primary">Open dashboard</button>
+      <p id="status" class="status" role="status"></p>
+      <p class="credit compact">Built by <a href="https://www.linkedin.com/in/aleksandr-shabanov/" target="_blank" rel="noreferrer">Alex Shabanov</a></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

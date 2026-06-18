@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Research Talent Dashboard icon">
+  <rect width="128" height="128" rx="28" fill="#2854c5"/>
+  <path d="M39 96V30h29c15 0 25 9 25 22 0 9-5 16-13 20l17 24H78L63 75h-8v21H39zm16-35h12c7 0 11-3 11-9s-4-9-11-9H55v18z" fill="#ffffff"/>
+  <circle cx="86" cy="31" r="6" fill="#b8d0ff"/>
+  <circle cx="98" cy="50" r="5" fill="#b8d0ff"/>
+  <path d="M86 31l12 19" fill="none" stroke="#b8d0ff" stroke-width="3" stroke-linecap="round"/>
+</svg>
